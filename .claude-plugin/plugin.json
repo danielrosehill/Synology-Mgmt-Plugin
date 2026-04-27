@@ -1,0 +1,13 @@
+{
+  "name": "synology-mgmt",
+  "version": "1.0.0",
+  "description": "Manage a Synology NAS via SSH — guided first-run onboarding, share/volume inspection, storage health, and file operations. Per-host config is stored outside the plugin so the same install works across multiple NAS environments.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "email": "public@danielrosehill.com",
+    "url": "https://danielrosehill.com"
+  },
+  "repository": "https://github.com/danielrosehill/Synology-Mgmt-Plugin",
+  "license": "MIT",
+  "keywords": ["synology", "nas", "dsm", "storage", "homelab", "sysadmin"]
+}
