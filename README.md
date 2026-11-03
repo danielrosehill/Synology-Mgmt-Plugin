@@ -1,5 +1,7 @@
 # Synology Management Plugin
 
+**Write-up:** [Claude Code plugins for non-coding work: homelab, data, media and admin](https://blog.danielrosehill.com/posts/claude-code-plugins-non-coding-workflows-xlkdop/)
+
 A Claude Code plugin for managing a Synology NAS. SSH-based operations with optional DSM HTTP API support.
 
 Per-host details (IP, SSH user, DSM URL, share root, credential references) are stored **outside the plugin** at `$CLAUDE_USER_DATA/synology-mgmt/config.json`, so the same install works against any number of NAS environments and survives plugin updates.
